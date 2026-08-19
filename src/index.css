@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap');
+
+body {
+  font-family: "Barlow", sans-serif;
+    @apply px-35 py-10 h-screen;
+}
